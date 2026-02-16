@@ -337,6 +337,7 @@ button:hover {
 } */
 
 /* RESET */
+/* ================= RESET ================= */
 * {
     margin: 0;
     padding: 0;
@@ -344,7 +345,7 @@ button:hover {
     scroll-behavior: smooth;
 }
 
-/* BODY */
+/* ================= BODY ================= */
 body {
     font-family: 'Segoe UI', sans-serif;
     background: linear-gradient(-45deg, #0f172a, #1e293b, #111827, #0f172a);
@@ -355,12 +356,12 @@ body {
 }
 
 @keyframes gradientBG {
-    0% {background-position: 0% 50%;}
-    50% {background-position: 100% 50%;}
-    100% {background-position: 0% 50%;}
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
 }
 
-/* PARTICLES */
+/* ================= PARTICLES ================= */
 #particles-js {
     position: fixed;
     width: 100%;
@@ -368,7 +369,7 @@ body {
     z-index: -1;
 }
 
-/* NAVBAR */
+/* ================= NAVBAR ================= */
 nav {
     position: fixed;
     width: 100%;
@@ -376,7 +377,7 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 20px 10%;
-    background: rgba(15, 23, 42, 0.8);
+    background: rgba(15, 23, 42, 0.85);
     backdrop-filter: blur(10px);
     z-index: 1000;
 }
@@ -390,8 +391,8 @@ nav ul {
 nav a {
     text-decoration: none;
     color: white;
-    transition: 0.3s;
     font-weight: 500;
+    transition: 0.3s ease;
 }
 
 nav a:hover {
@@ -400,6 +401,7 @@ nav a:hover {
 
 .logo {
     color: #6366f1;
+    font-weight: bold;
 }
 
 #theme-toggle {
@@ -410,7 +412,7 @@ nav a:hover {
     color: white;
 }
 
-/* HERO */
+/* ================= HERO ================= */
 .hero {
     height: 100vh;
     display: flex;
@@ -452,8 +454,8 @@ nav a:hover {
     padding: 12px 25px;
     border-radius: 8px;
     text-decoration: none;
-    transition: 0.3s;
     font-weight: 500;
+    transition: 0.3s ease;
 }
 
 .primary-btn {
@@ -490,75 +492,44 @@ nav a:hover {
     box-shadow: 0 0 30px rgba(99,102,241,0.5);
 }
 
-/* SECTIONS */
+/* ================= SECTIONS ================= */
 .section {
     padding: 100px 10%;
     text-align: center;
 }
 
 .section.dark {
-    background: rgba(255,255,255,0.05);
+    background: rgba(255,255,255,0.04);
     backdrop-filter: blur(10px);
 }
 
 .section h2 {
     font-size: 38px;
-    margin-bottom: 40px;
+    margin-bottom: 50px;
 }
 
-.section-text {
-    max-width: 700px;
-    margin: auto;
-    color: #cbd5e1;
-}
-
-/* GRID */
+/* ================= GRID ================= */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
+    gap: 30px;
 }
 
-/* GLASS CARDS */
+/* ================= CARDS ================= */
 .card {
     background: rgba(255,255,255,0.05);
     backdrop-filter: blur(12px);
     border: 1px solid rgba(255,255,255,0.1);
     padding: 30px;
     border-radius: 16px;
-    transition: 0.3s;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
     transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(99,102,241,0.15);
 }
 
-/* PROGRESS BARS */
-.progress {
-    background: rgba(255,255,255,0.1);
-    border-radius: 20px;
-    height: 10px;
-    margin: 10px 0 20px;
-}
-
-.progress div {
-    height: 100%;
-    border-radius: 20px;
-    background: linear-gradient(90deg, #6366f1, #22d3ee);
-    animation: grow 2s ease forwards;
-}
-
-@keyframes grow {
-    from { width: 0; }
-}
-
-/* COUNTER */
-.highlight h3 {
-    font-size: 40px;
-    color: #6366f1;
-}
-
-/* CODING PROFILE LINKS */
 .card a {
     display: inline-block;
     margin-top: 15px;
@@ -567,61 +538,59 @@ nav a:hover {
     text-decoration: none;
     background: #6366f1;
     color: white;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .card a:hover {
     background: #4f46e5;
 }
 
-/* CONTACT */
-.contact-links a {
-    display: inline-block;
-    margin: 10px;
-    padding: 10px 20px;
-    border-radius: 8px;
-    text-decoration: none;
+/* ================= SKILLS ================= */
+.skills-container {
+    margin-top: 40px;
+}
+
+.skills-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.skill-category {
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 16px;
+}
+
+.skill-category h3 {
+    margin-bottom: 18px;
+    color: #6366f1;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-tags span {
+    padding: 6px 14px;
+    background: rgba(99,102,241,0.15);
+    border: 1px solid rgba(99,102,241,0.3);
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.skill-tags span:hover {
     background: #6366f1;
     color: white;
-    transition: 0.3s;
 }
 
-.contact-links a:hover {
-    background: #4f46e5;
-}
-
-/* LIGHT MODE */
-.light-mode {
-    background: #f8fafc;
-    color: #0f172a;
-}
-
-.light-mode nav {
-    background: rgba(255,255,255,0.9);
-}
-
-.light-mode .section.dark {
-    background: #e2e8f0;
-}
-
-.light-mode .card {
-    background: white;
-    color: #0f172a;
-}
-
-/* RESPONSIVE */
-@media (max-width: 768px) {
-    .hero-content {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .hero-image {
-        margin-top: 30px;
-    }
-}
-/* PROFESSIONAL CONTACT CARD */
-
+/* ================= CONTACT ================= */
 .contact-card {
     max-width: 600px;
     margin: 50px auto 0;
@@ -670,55 +639,53 @@ nav a:hover {
 .contact-row a:hover {
     color: #6366f1;
 }
-/* SKILLS SECTION STRUCTURED LAYOUT */
 
-.skills-container {
-    margin-top: 40px;
-}
-
-.skills-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    margin-bottom: 30px;
-}
-
-.skill-category {
-    background: rgba(255,255,255,0.04);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255,255,255,0.08);
-    padding: 25px;
-    border-radius: 16px;
-}
-
-.skill-category h3 {
-    margin-bottom: 15px;
+/* ================= IMPACT COUNTERS ================= */
+.highlight h3 {
+    font-size: 40px;
     color: #6366f1;
 }
 
-.skill-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
+/* ================= LIGHT MODE ================= */
+.light-mode {
+    background: #f8fafc;
+    color: #0f172a;
 }
 
-.skill-tags span {
-    padding: 6px 14px;
-    background: rgba(99,102,241,0.15);
-    border: 1px solid rgba(99,102,241,0.3);
-    border-radius: 20px;
-    font-size: 14px;
-    transition: 0.3s;
+.light-mode nav {
+    background: rgba(255,255,255,0.9);
 }
 
-.skill-tags span:hover {
-    background: #6366f1;
-    color: white;
+.light-mode .section.dark {
+    background: #e2e8f0;
 }
 
-/* Responsive */
+.light-mode .card,
+.light-mode .skill-category,
+.light-mode .contact-card {
+    background: white;
+    color: #0f172a;
+}
+
+/* ================= RESPONSIVE ================= */
 @media (max-width: 768px) {
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
     .skills-row {
         grid-template-columns: 1fr;
     }
+
+    .contact-row {
+        flex-direction: column;
+        gap: 6px;
+    }
 }
+
